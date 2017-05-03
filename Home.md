@@ -20,7 +20,7 @@ This is our Timeline:
 - textual Tutorial for every Animation
 
 4. Landmark 29.5:
--optical improvement
+- Optical improvement
 
 Optional Features:
 - Level system
